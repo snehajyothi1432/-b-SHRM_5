@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>AgriSmart Dashboard</title>
+
+<style>
+
+body{
+font-family: Arial, sans-serif;
+background:#f2f4f5;
+margin:0;
+padding:0;
+text-align:center;
+}
+
+/* header */
+header{
+display:flex;
+justify-content:flex-end;
+padding:15px 40px;
+}
+
+/* language dropdown */
+select{
+padding:6px 10px;
+border-radius:6px;
+}
+
+/* welcome banner */
+.banner{
+background:linear-gradient(135deg,#2e7d32,#1b5e20);
+color:white;
+width:80%;
+margin:20px auto;
+padding:50px;
+border-radius:20px;
+box-shadow:0 8px 20px rgba(0,0,0,0.2);
+}
+
+.banner h1{
+font-size:42px;
+margin:10px 0;
+}
+
+.banner h3{
+font-weight:normal;
+}
+
+.banner p{
+max-width:600px;
+margin:auto;
+line-height:1.6;
+}
+
+/* cards section */
+
+.cards{
+display:flex;
+justify-content:center;
+gap:40px;
+margin:40px;
+}
+
+.card{
+background:white;
+padding:30px;
+width:320px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+text-align:left;
+}
+
+.card h2{
+color:#2e7d32;
+}
+
+</style>
+
+
+<script>
+
+function changeLanguage(){
+
+let lang=document.getElementById("language").value;
+
+if(lang==="english"){
+
+document.getElementById("welcome").innerText="Welcome to AgriSmart";
+document.getElementById("subtitle").innerText="Market Intelligence & Government Access for Farmers";
+
+document.getElementById("desc").innerText=
+"Your companion in modern farming. We provide real-time market insights and direct access to essential government schemes to empower farmers.";
+
+document.getElementById("market_title").innerText="Market Insight";
+document.getElementById("market_desc").innerText=
+"View real-time prices for your crops across various markets and plan your harvest for maximum profit.";
+
+document.getElementById("gov_title").innerText="Government Schemes";
+document.getElementById("gov_desc").innerText=
+"Stay updated on financial aid, insurance, and subsidy programs provided by the government.";
+
+}
+
+if(lang==="hindi"){
+
+document.getElementById("welcome").innerText="एग्रीस्मार्ट में आपका स्वागत है";
+document.getElementById("subtitle").innerText="किसानों के लिए बाजार जानकारी और सरकारी योजनाएं";
+
+document.getElementById("desc").innerText=
+"आधुनिक खेती में आपका साथी। हम किसानों को वास्तविक समय की बाजार जानकारी और सरकारी योजनाओं तक सीधी पहुंच प्रदान करते हैं।";
+
+document.getElementById("market_title").innerText="बाजार जानकारी";
+document.getElementById("market_desc").innerText=
+"अपनी फसलों के बाजार मूल्य देखें और अधिक लाभ के लिए अपनी फसल की योजना बनाएं।";
+
+document.getElementById("gov_title").innerText="सरकारी योजनाएं";
+document.getElementById("gov_desc").innerText=
+"सरकार द्वारा प्रदान की जाने वाली वित्तीय सहायता, बीमा और सब्सिडी योजनाओं की जानकारी प्राप्त करें।";
+
+}
+
+if(lang==="kannada"){
+
+document.getElementById("welcome").innerText="ಅಗ್ರಿಸ್ಮಾರ್ಟ್‌ಗೆ ಸ್ವಾಗತ";
+document.getElementById("subtitle").innerText="ರೈತರಿಗೆ ಮಾರುಕಟ್ಟೆ ಮಾಹಿತಿ ಮತ್ತು ಸರ್ಕಾರದ ಯೋಜನೆಗಳು";
+
+document.getElementById("desc").innerText=
+"ಆಧುನಿಕ ಕೃಷಿಯಲ್ಲಿ ನಿಮ್ಮ ಸಹಯೋಗಿ. ನಾವು ರೈತರಿಗೆ ನೇರ ಮಾರುಕಟ್ಟೆ ಮಾಹಿತಿ ಮತ್ತು ಸರ್ಕಾರದ ಯೋಜನೆಗಳ ಪ್ರವೇಶವನ್ನು ಒದಗಿಸುತ್ತೇವೆ.";
+
+document.getElementById("market_title").innerText="ಮಾರುಕಟ್ಟೆ ಮಾಹಿತಿ";
+document.getElementById("market_desc").innerText=
+"ನಿಮ್ಮ ಬೆಳೆಗಳ ಮಾರುಕಟ್ಟೆ ಬೆಲೆಗಳನ್ನು ನೋಡಿ ಮತ್ತು ಹೆಚ್ಚು ಲಾಭಕ್ಕಾಗಿ ನಿಮ್ಮ ಕೊಯ್ಲು ಯೋಜನೆ ಮಾಡಿಕೊಳ್ಳಿ.";
+
+document.getElementById("gov_title").innerText="ಸರ್ಕಾರದ ಯೋಜನೆಗಳು";
+document.getElementById("gov_desc").innerText=
+"ಸರ್ಕಾರ ನೀಡುವ ಆರ್ಥಿಕ ಸಹಾಯ, ವಿಮೆ ಮತ್ತು ಅನುದಾನ ಯೋಜನೆಗಳ ಬಗ್ಗೆ ತಿಳಿದುಕೊಳ್ಳಿ.";
+
+}
+
+}
+
+</script>
+
+</head>
+
+<body>
+
+<header>
+
+<select id="language" onchange="changeLanguage()">
+<option value="english">English</option>
+<option value="hindi">Hindi</option>
+<option value="kannada">Kannada</option>
+</select>
+
+</header>
+
+
+<div class="banner">
+
+<h1 id="welcome">Welcome to AgriSmart</h1>
+
+<h3 id="subtitle">Market Intelligence & Government Access for Farmers</h3>
+
+<p id="desc">
+Your companion in modern farming. We provide real-time market insights and direct access to essential government schemes to empower farmers.
+</p>
+
+</div>
+
+
+<div class="cards">
+
+<div class="card">
+
+<h2 id="market_title">Market Insight</h2>
+
+<p id="market_desc">
+View real-time prices for your crops across various markets and plan your harvest for maximum profit.
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2 id="gov_title">Government Schemes</h2>
+
+<p id="gov_desc">
+Stay updated on financial aid, insurance, and subsidy programs provided by the government.
+</p>
+
+</div>
+
+</div>
+
+</body>
+</html>
